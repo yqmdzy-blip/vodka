@@ -1,3 +1,7 @@
+> **Project PS5 · 基于 VODKA 的 Windows 游戏启动器**  
+> 本分支保留上游运行后端，独立启动器位于 [Project-PS5](Project-PS5/)。[Windows 安装包和源码](https://github.com/yqmdzy-blip/Project-PS5/releases/latest) · [中文安装说明](Project-PS5/INSTALL.md) · [启动器仓库](https://github.com/yqmdzy-blip/Project-PS5)  
+> Community fork. The launcher is maintained separately and is not an official VODKA release.
+
 # VODKA
 
 **[💬 Join VODKA on Fluxer](https://fluxer.gg/KWtkSeP9)** · **[☕ Support on Ko-fi](https://ko-fi.com/skuza)**
